@@ -1,0 +1,1 @@
+CFBot . [Download Latest Version](https://github.com/510208/cfbot/releases/latest) . [Source Code](https://github.com/510208/cfbot/tree/1.0.4)
